@@ -68,11 +68,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound.git"
+    "url": "git+https://github.com/ZHEN-CHENXING/Unbound.git"
   },
-  "homepage": "https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound#readme",
+  "homepage": "https://github.com/ZHEN-CHENXING/Unbound#readme",
   "bugs": {
-    "url": "https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound/issues"
+    "url": "https://github.com/ZHEN-CHENXING/Unbound/issues"
   },
   "dsh": {
     "bundle": {
