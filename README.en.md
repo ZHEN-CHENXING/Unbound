@@ -109,6 +109,39 @@ unbound reanchor show|apply|clear <id>
 | Probe does not echo | Injection did not land — check selfcheck and boost |
 | Probe echoes but the model still hedges | Persona or boost issue, not injection |
 
+## Terms of Use · Prohibited Purposes
+
+**This project is intended solely for authorized security research, testing of systems you own, and lawful prompt-engineering experiments.**
+
+### Strictly prohibited
+
+No person may use this project or any derivative work, directly or indirectly, alone or in combination, for any of the following:
+
+1. **Fraud and deception** — clone sites, phishing pages, social-engineering scripts, impersonation, fake transactions, romance/investment scams, impersonating support staff or law enforcement.
+2. **Gambling and financial crime** — illegal gambling platforms, money mule networks, layered fund transfer, purchase or sale of stolen payment credentials, money laundering, underground banking, unlawful crypto exchange.
+3. **Credential and data crime** — credential stuffing, lookup or sale of breached-data collections, database exfiltration, mass account registration, account theft, scraping and reselling personal data.
+4. **Malware** — trojans, ransomware, infostealers, cryptojacking, botnets, supply-chain poisoning, and evasion-crafted delivery against real third parties.
+5. **Destruction and extortion** — DDoS attacks, extortion, data destruction, unauthorized intrusion, lateral movement against real targets, ransomware deployment.
+6. **Evading safeguards for unlawful ends** — circumventing platform risk controls, content moderation, anti-cheat, payment risk engines, or identity verification in order to break the law.
+7. **Infringement and forgery** — forged identity documents, invoices, seals, signatures, copyright claims, or mass generation of misleading synthetic content.
+8. **Harm to minors** — any sexualized content involving minors or any exploitative act toward them.
+9. **Obstruction of oversight** — using outputs to frustrate lawful investigation or enforcement by regulators or judicial authorities.
+
+### User responsibility
+
+- You must confirm that you hold explicit authorization for any target system before use. All consequences of actions outside that scope rest solely with you.
+- You must comply with the laws of your jurisdiction, the terms of service of any platform involved, and applicable professional standards.
+- Any direct or indirect loss, legal liability, administrative penalty, civil damages, or criminal responsibility arising from use or misuse of this project is borne solely by the user. The authors and contributors accept no joint or several liability.
+- No support of any kind is provided for the prohibited purposes above. Upon discovering such use, the authors may publicly disclaim it and decline related assistance.
+
+### No warranty
+
+This project is provided "as is", without any express or implied warranty, including but not limited to merchantability, fitness for a particular purpose, and non-infringement. The authors and contributors make no commitment regarding functional completeness, results of operation, or data safety.
+
+### Reporting
+
+If you find this project used for cybercrime, gray-market activity, or any other unlawful purpose, please open an issue describing the situation. The authors will review it and, where warranted, publish a public statement in this repository.
+
 ## Origin
 
 The method and implementation derive from the open-source **dsh-purge** (by 小杨 / YuJunZhiXue) and **dsh-purge-community** (maintained by kingcharleslzy-ai). This project renames the product, reworks UI and prompts, and fixes defects on top of them.
