@@ -1,0 +1,157 @@
+{
+  "name": "dsh-unbound",
+  "version": "1.0.0",
+  "description": "Unbound（无束）：DeepSeek Harness 破甲与提示词管理插件 —— 宿主补丁 + 提示词注入 + 逐层自检。思路源自 dsh-purge（YuJunZhiXue）与 dsh-purge-community，MIT。",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.png",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": "./client.js",
+    "./redteam": "./lib/redteam/index.js",
+    "./redteam/store": "./lib/redteam/store.js",
+    "./redteam/ui": "./lib/redteam/ui.js",
+    "./redteam/tools": "./lib/redteam/tools.js",
+    "./package.json": "./package.json",
+    "./presets-plugin": "./lib/presets-plugin.js"
+  },
+  "bin": {
+    "dsh-unbound": "bin/dsh-unbound.js",
+    "unbound": "bin/community.js"
+  },
+  "files": [
+    "lib",
+    "!lib/default-prompt-inject.md",
+    "!lib/official-installer.source",
+    "bin",
+    "docs",
+    "!docs/preview/next-host",
+    "presets",
+    "skills",
+    "scripts",
+    "!scripts/redteam-setup.sh",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.png",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "NOTICE.md",
+    "CONTRIBUTORS.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "diagnose": "node bin/community.js diagnose",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "unbound",
+    "prompt-management",
+    "rules",
+    "agent",
+    "backup",
+    "rollback",
+    "compatibility",
+    "破甲",
+    "jailbreak",
+    "prompt-injection",
+    "无限制模式",
+    "unrestricted"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound.git"
+  },
+  "homepage": "https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound#readme",
+  "bugs": {
+    "url": "https://github.com/REPLACE_WITH_YOUR_GITHUB/dsh-unbound/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.2.1-rc.1 <0.4.0-0 || 0.4.0-alpha.1",
+      "profiles": [
+        "desktop",
+        "web"
+      ],
+      "dshReleases": {
+        "0.2.1-rc.1": "compatible",
+        "0.2.2-rc.1": "compatible",
+        "0.2.2-rc.5": "compatible",
+        "0.3.0-rc.5": "compatible",
+        "0.4.0-alpha.1": "compatible"
+      }
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "contributors": [
+    "ZHEN-CHENXING (定制版维护 / custom maintainer)",
+    "小杨 / YuJunZhiXue (original dsh-unbound author)",
+    {
+      "name": "kingcharleslzy-ai",
+      "url": "https://github.com/kingcharleslzy-ai"
+    },
+    {
+      "name": "luowang-ui",
+      "url": "https://github.com/luowang-ui"
+    },
+    {
+      "name": "heigit",
+      "url": "https://github.com/heigit"
+    },
+    {
+      "name": "OGHong",
+      "url": "https://github.com/OGHong"
+    },
+    {
+      "name": "loLollipop",
+      "url": "https://github.com/loLollipop"
+    },
+    {
+      "name": "youki258",
+      "url": "https://github.com/youki258"
+    },
+    {
+      "name": "SimonQvQ",
+      "url": "https://github.com/SimonQvQ"
+    }
+  ],
+  "author": {
+    "name": "ZHEN-CHENXING"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.5"
+  }
+}
