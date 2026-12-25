@@ -16056,7 +16056,7 @@ function CommunityMaintenance({ localVersion = "" } = {}) {
       h(
         "a",
         {
-          href: "https://github.com/kingcharleslzy-ai/dsh-unbound/releases",
+          href: "https://github.com/ZHEN-CHENXING/Unbound/releases",
           target: "_blank",
           rel: "noreferrer"
         },
@@ -17561,7 +17561,7 @@ function NoticePage() {
     WelcomeNotice,
     {
       inline: true,
-      repo: true ? "https://github.com/kingcharleslzy-ai/dsh-unbound" : void 0
+      repo: true ? "https://github.com/ZHEN-CHENXING/Unbound" : void 0
     },
     h(UnboundPage)
   );
@@ -17579,7 +17579,7 @@ function PanelOverlays() {
     null,
     h("style", null, UNBOUND_CSS + XITING_CSS),
     compact ? null : h(WelcomeNotice, {
-      repo: true ? "https://github.com/kingcharleslzy-ai/dsh-unbound" : void 0
+      repo: true ? "https://github.com/ZHEN-CHENXING/Unbound" : void 0
     }),
     h(EnvAdaptSendGate),
     h(CompactionGuardNotice),

@@ -27,7 +27,6 @@
     "!lib/official-installer.source",
     "bin",
     "docs",
-    "!docs/preview/next-host",
     "presets",
     "skills",
     "scripts",

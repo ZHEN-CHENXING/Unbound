@@ -63,7 +63,7 @@ function Install-Signed([string]$Version,[string]$Channel,[string[]]$Hash,[strin
 if ($Mode -eq 'candidate') {
     $pkg = (Resolve-Path -LiteralPath $Candidate).Path
     $baseline = Join-Path $root 'baseline.tgz'
-    curl.exe -fsSL --retry 2 --max-time 120 -o $baseline https://github.com/kingcharleslzy-ai/dsh-unbound/releases/download/v1.8.17/dsh-unbound-1.8.17.tgz
+    curl.exe -fsSL --retry 2 --max-time 120 -o $baseline https://github.com/ZHEN-CHENXING/Unbound/releases/download/v1.8.17/dsh-unbound-1.8.17.tgz
     if ($LASTEXITCODE) { throw 'Historical plugin download failed' }
     $builds = node --input-type=module -e "import {windowsRuntimes} from './lib/windows-runtime-releases.mjs'; console.log(JSON.stringify(Object.fromEntries(windowsRuntimes)))" | ConvertFrom-Json
     if ($LASTEXITCODE) { throw 'Missing official build information' }
@@ -101,7 +101,7 @@ if ($Mode -like 'rc5-*') {
     # #280 / #345: same signed builds and same destination in four separate VMs.
     # Only the two positive controls retain the obsolete junction during install.
     $old = Join-Path $root 'old.tgz'
-    curl.exe -fsSL --retry 2 --max-time 120 -o $old 'https://github.com/kingcharleslzy-ai/dsh-unbound/releases/download/v1.7.20/dsh-unbound-1.7.20.tgz'
+    curl.exe -fsSL --retry 2 --max-time 120 -o $old 'https://github.com/ZHEN-CHENXING/Unbound/releases/download/v1.7.20/dsh-unbound-1.7.20.tgz'
     if ($LASTEXITCODE -or (Get-FileHash $old).Hash -ne '5b3d66e804ea0b1cf6ef01035a292755ab9fea771b8f5338000954075dd6b45a') { throw 'Incorrect historical plugin digest' }
     tar.exe -xf $old -C $root package/lib package/package.json
     if ($LASTEXITCODE) { throw 'Cannot stage historical layout helper' }
