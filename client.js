@@ -14908,16 +14908,14 @@ function RulesSection() {
 // src/components/skills.js
 function skillUiAllowed(d) {
   if (!d) return false;
+  // Unbound 从 1.0.0 起自带技能管理，能力由宿主服务决定，不再用版本号设门槛。
+  // 只排除上游 1.1.11 那个已知缺路的版本；服务端已判定 skills_error 的情况在此之前就返回了。
   const ver = String(d.plugin_version || d.localVersion || "").replace(
     /^v/i,
     ""
   );
   if (/^1\.1\.11(?:-|$)/.test(ver)) return false;
-  const parts = ver.match(/^(\d+)\.(\d+)\.(\d+)/);
-  if (!parts) return false;
-  if (+parts[1] !== 1) return +parts[1] > 1;
-  if (+parts[2] !== 1) return +parts[2] > 1;
-  return +parts[3] >= 12;
+  return true;
 }
 function SkillsSection() {
   const t = useT();
